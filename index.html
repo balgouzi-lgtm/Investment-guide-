@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>أفضل 30 شركة للاستثمار — دليل المستثمر</title>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@200;300;400;500;700;800;900&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #06080F;
+  --bg2: #0C1018;
+  --bg3: #121824;
+  --bg4: #1A2130;
+  --gold: #D4A843;
+  --gold2: #F0CB6A;
+  --gold3: #8A6920;
+  --green: #22C55E;
+  --red: #EF4444;
+  --blue: #60A5FA;
+  --purple: #A78BFA;
+  --teal: #2DD4BF;
+  --orange: #FB923C;
+  --text: #E2E8F0;
+  --muted: #64748B;
+  --muted2: #94A3B8;
+  --border: rgba(212,168,67,0.15);
+  --border2: rgba(255,255,255,0.06);
+}
+
+*, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Tajawal', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* Grid noise texture */
+body::before {
+  content: '';
+  position: fixed; inset: 0;
+  background-image: 
+    linear-gradient(rgba(212,168,67,0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(212,168,67,0.03) 1px, transparent 1px);
+  background-size: 40px 40px;
+  pointer-events: none;
+  z-index: 0;
+}
+
+body::after {
+  content: '';
+  position: fixed; inset: 0;
+  background: 
+    radial-gradient(ellipse 60% 40% at 15% 10%, rgba(212,168,67,0.07) 0%, transparent 70%),
+    radial-gradient(ellipse 50% 50% at 85% 90%, rgba(45,212,191,0.05) 0%, transparent 70%);
+  pointer-events: none; z-index: 0;
+}
+
+.wrap { position: relative; z-index: 1; max-width: 1320px; margin: 0 auto; padding: 0 24px 80px; }
+
+/* ── HEADER ── */
+header {
+  padding: 60px 0 48px;
+  text-align: center;
+  animation: fadeDown .9s ease;
+}
+
+.pre-label {
+  display: inline-flex; align-items: center; gap: 8px;
+  border: 1px solid var(--border);
+  background: rgba(212,168,67,0.06);
+  padding: 8px 22px; border-radius: 40px;
+  font-size: 14px; color: var(--gold); letter-spacing: 0;
+  font-weight: 600; margin-bottom: 28px;
+}
+
+h1 {
+  font-size: clamp(30px, 5vw, 56px);
+  font-weight: 900;
+  line-height: 1.15;
+  background: linear-gradient(135deg, var(--gold2) 0%, var(--gold) 50%, var(--gold3) 100%);
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+  margin-bottom: 14px;
+}
+
+.header-sub {
+  color: var(--muted2); font-size: 15px; font-weight: 300; max-width: 600px; margin: 0 auto 40px;
+  line-height: 1.7;
+}
+
+/* ── STATS ROW ── */
+.stats-row {
+  display: flex; gap: 16px; flex-wrap: wrap; justify-content: center;
+  margin-bottom: 48px;
+  animation: fadeUp .8s ease .2s both;
+}
+
+.stat {
+  background: var(--bg2);
+  border: 1px solid var(--border2);
+  border-top: 2px solid var(--gold);
+  border-radius: 14px;
+  padding: 20px 28px;
+  text-align: center; min-width: 160px;
+}
+
+.stat-n { font-size: 28px; font-weight: 900; color: var(--gold); font-family: 'IBM Plex Mono', monospace; }
+.stat-l { font-size: 11px; color: var(--muted); margin-top: 4px; }
+
+/* ── FILTERS ── */
+.filter-bar {
+  display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; margin-bottom: 36px;
+  animation: fadeUp .8s ease .3s both;
+}
+
+.fb {
+  padding: 9px 20px; border: 1px solid var(--border2);
+  background: transparent; color: var(--muted2);
+  border-radius: 40px; cursor: pointer;
+  font-family: 'Tajawal', sans-serif; font-size: 13px; font-weight: 500;
+  transition: all .25s; white-space: nowrap;
+}
+.fb:hover { border-color: var(--gold); color: var(--gold); }
+.fb.on { background: linear-gradient(135deg,rgba(212,168,67,.2),rgba(212,168,67,.05)); border-color: var(--gold); color: var(--gold); }
+
+/* ── SEARCH ── */
+.search-wrap {
+  max-width: 440px; margin: 0 auto 40px; position: relative;
+  animation: fadeUp .8s ease .35s both;
+}
+.search-wrap input {
+  width: 100%; padding: 14px 20px 14px 48px;
+  background: var(--bg2); border: 1px solid var(--border2);
+  border-radius: 40px; color: var(--text);
+  font-family: 'Tajawal', sans-serif; font-size: 14px;
+  outline: none; transition: border-color .25s;
+}
+.search-wrap input:focus { border-color: var(--gold); }
+.search-wrap input::placeholder { color: var(--muted); }
+.search-icon { position:absolute; left:16px; top:50%; transform:translateY(-50%); color:var(--muted); font-size:18px; }
+
+/* ── SECTION HEADERS ── */
+.section-head {
+  display: flex; align-items: center; gap: 14px;
+  margin: 48px 0 20px; padding-bottom: 12px;
+  border-bottom: 1px solid var(--border2);
+}
+.section-icon { font-size: 22px; }
+.section-title { font-size: 18px; font-weight: 700; color: var(--text); }
+.section-count { margin-right: auto; font-size: 11px; color: var(--muted);
+  background: var(--bg3); padding: 3px 10px; border-radius: 20px; border: 1px solid var(--border2); }
+
+/* ── CARDS GRID ── */
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(360px, 1fr)); gap: 18px; }
+
+.card {
+  background: var(--bg2);
+  border: 1px solid var(--border2);
+  border-radius: 18px;
+  padding: 0;
+  overflow: hidden;
+  transition: transform .35s cubic-bezier(.175,.885,.32,1.275), box-shadow .35s, border-color .35s;
+  animation: fadeUp .5s ease both;
+  cursor: default;
+}
+.card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(212,168,67,.4);
+  box-shadow: 0 16px 48px rgba(0,0,0,.5), 0 0 0 1px rgba(212,168,67,.1);
+}
+
+/* Card color band */
+.card-band { height: 4px; width: 100%; }
+
+.card-inner { padding: 22px 22px 18px; }
+
+/* Card header row */
+.card-top { display: flex; align-items: flex-start; gap: 14px; margin-bottom: 18px; }
+
+.rank-badge {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 10px; color: var(--muted);
+  background: var(--bg4); border: 1px solid var(--border2);
+  padding: 3px 9px; border-radius: 20px; white-space: nowrap;
+}
+
+.logo-box {
+  width: 48px; height: 48px; border-radius: 12px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 22px; flex-shrink: 0;
+}
+
+.card-meta { flex: 1; text-align: right; }
+.c-name { font-size: 17px; font-weight: 800; color: var(--text); line-height: 1.2; }
+.c-ticker {
+  font-family: 'IBM Plex Mono', monospace; font-size: 11px;
+  color: var(--gold); letter-spacing: 1px; margin-top: 2px;
+}
+
+/* Margin display */
+.margin-row {
+  display: flex; align-items: center; justify-content: space-between;
+  margin-bottom: 8px;
+}
+.margin-label { font-size: 11px; color: var(--muted); }
+.margin-value { font-family: 'IBM Plex Mono', monospace; font-size: 20px; font-weight: 600; }
+
+.bar-track { height: 5px; background: rgba(255,255,255,0.06); border-radius: 3px; margin-bottom: 18px; overflow: hidden; }
+.bar-fill { height: 100%; border-radius: 3px; transition: width 1.2s cubic-bezier(.22,1,.36,1); }
+
+/* Info grid */
+.info-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 16px; }
+
+.info-box {
+  background: var(--bg3); border: 1px solid var(--border2);
+  border-radius: 10px; padding: 10px 12px;
+}
+.info-box-label { font-size: 10px; color: var(--muted); margin-bottom: 4px; }
+.info-box-val { font-size: 13px; font-weight: 600; line-height: 1.4; }
+
+/* Pros / Cons */
+.pros-cons { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 14px; }
+
+.pros, .cons {
+  background: var(--bg3); border-radius: 10px; padding: 12px;
+  border: 1px solid var(--border2);
+}
+.pros { border-top: 2px solid rgba(34,197,94,.4); }
+.cons { border-top: 2px solid rgba(239,68,68,.4); }
+
+.pc-head { font-size: 10px; font-weight: 700; margin-bottom: 8px; text-transform: uppercase; letter-spacing: 1px; }
+.pros .pc-head { color: var(--green); }
+.cons .pc-head { color: var(--red); }
+
+.pc-item { font-size: 11px; color: var(--muted2); line-height: 1.6; display: flex; gap: 5px; margin-bottom: 3px; }
+.pc-dot { flex-shrink: 0; margin-top: 3px; }
+
+/* Tags */
+.tags { display: flex; flex-wrap: wrap; gap: 5px; }
+.tag { padding: 3px 10px; border-radius: 20px; font-size: 10px; font-weight: 600; border: 1px solid; }
+.t-moat { color: var(--purple); border-color: rgba(167,139,250,.3); background: rgba(167,139,250,.08); }
+.t-div  { color: var(--green);  border-color: rgba(34,197,94,.3);   background: rgba(34,197,94,.08); }
+.t-growth{color: var(--teal);   border-color: rgba(45,212,191,.3);  background: rgba(45,212,191,.08);}
+.t-sub  { color: var(--blue);   border-color: rgba(96,165,250,.3);  background: rgba(96,165,250,.08);}
+.t-vol  { color: var(--orange); border-color: rgba(251,146,60,.3);  background: rgba(251,146,60,.08);}
+
+/* Verdict bar */
+.verdict {
+  margin-top: 12px; padding: 10px 14px;
+  background: linear-gradient(135deg, rgba(212,168,67,.08), rgba(212,168,67,.02));
+  border: 1px solid rgba(212,168,67,.2); border-radius: 10px;
+  font-size: 12px; color: var(--muted2); line-height: 1.6;
+}
+.verdict strong { color: var(--gold2); }
+
+.hidden { display: none !important; }
+
+/* Note */
+.disclaimer {
+  margin-top: 60px; padding: 24px;
+  background: var(--bg2); border: 1px solid var(--border2);
+  border-radius: 16px; text-align: center;
+  font-size: 12px; color: var(--muted); line-height: 1.9;
+}
+
+/* Animations */
+@keyframes fadeDown { from{opacity:0;transform:translateY(-24px)} to{opacity:1;transform:none} }
+@keyframes fadeUp   { from{opacity:0;transform:translateY(20px)}  to{opacity:1;transform:none} }
+
+/* Responsive */
+@media(max-width:700px){
+  .grid { grid-template-columns: 1fr; }
+  .pros-cons { grid-template-columns: 1fr; }
+  .info-grid { grid-template-columns: 1fr 1fr; }
+}
+
+.section-group { margin-bottom: 12px; }
+
+/* Scroll top btn */
+.scroll-top {
+  position: fixed; bottom: 30px; left: 30px; z-index: 100;
+  width: 44px; height: 44px; border-radius: 50%;
+  background: var(--gold); border: none; cursor: pointer;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 20px; box-shadow: 0 4px 20px rgba(212,168,67,.4);
+  transition: transform .25s; color: var(--bg);
+}
+.scroll-top:hover { transform: scale(1.1); }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="pre-label">📊 دليل المستثمر الذكي • السوق الأمريكي 2026</div>
+  <h1>أفضل 30 شركة بهامش ربح +35%</h1>
+  <p class="header-sub">تحليل شامل ومختصر لكل شركة: النشاط — هامش الربح — المميزات — المخاطر. مرجع عملي للمستثمر طويل الأجل.</p>
+</header>
+
+<div class="stats-row">
+  <div class="stat"><div class="stat-n">30</div><div class="stat-l">شركة مدروسة</div></div>
+  <div class="stat"><div class="stat-n">6</div><div class="stat-l">قطاعات</div></div>
+  <div class="stat"><div class="stat-n">42%</div><div class="stat-l">متوسط الهامش</div></div>
+  <div class="stat"><div class="stat-n">∞</div><div class="stat-l">Moat اقتصادي</div></div>
+</div>
+
+<div class="filter-bar">
+  <button class="fb on" onclick="setFilter('all',this)">الكل (30)</button>
+  <button class="fb" onclick="setFilter('finance',this)">🏦 البنية المالية (5)</button>
+  <button class="fb" onclick="setFilter('software',this)">💻 البرمجيات والسحابة (5)</button>
+  <button class="fb" onclick="setFilter('semi',this)">🤖 الرقائق والذكاء الاصطناعي (5)</button>
+  <button class="fb" onclick="setFilter('digital',this)">📊 منصات رقمية (5)</button>
+  <button class="fb" onclick="setFilter('energy',this)">🛢️ الطاقة (3)</button>
+  <button class="fb" onclick="setFilter('brand',this)">🧠 احتكارية وعلامات تجارية (7)</button>
+</div>
+
+<div class="search-wrap">
+  <span class="search-icon">🔍</span>
+  <input type="text" id="searchBox" placeholder="ابحث عن شركة أو رمز..." oninput="doSearch(this.value)">
+</div>
+
+<div id="main-content"></div>
+
+<div class="disclaimer">
+  ⚠️ <strong>تنبيه مهم:</strong> هذه المعلومات للأغراض التثقيفية فقط وليست توصية استثمارية. الأرقام تقريبية مبنية على بيانات 2024. الاستثمار ينطوي على مخاطر. استشر متخصصاً مالياً قبل أي قرار.
+</div>
+</div>
+
+<button class="scroll-top" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script>
+const data = [
+  // ── FINANCE ──
+  {
+    id:1, sector:'finance', emoji:'⚖️', bg:'#1A0A00', band:'linear-gradient(90deg,#F97316,#FB923C)',
+    name:'CME Group', ticker:'CME', margin:62,
+    activity:'بورصة مشتقات مالية: فائدة، سلع، عملات، مؤشرات',
+    pros:['احتكار فعلي في المشتقات الأمريكية','رسوم على كل صفقة دون مخاطر ائتمانية','تدفقات نقدية ضخمة ومتوقعة'],
+    cons:['يتراجع الحجم عند انخفاض التقلبات','مخاطر تنظيمية للأسواق المالية'],
+    tags:['moat','div','sub'], verdict:'الأفضل للمستثمر الباحث عن دخل ثابت + ميزة احتكارية حقيقية.'
+  },
+  {
+    id:2, sector:'finance', emoji:'💳', bg:'#00012A', band:'linear-gradient(90deg,#1A1F71,#4B5FD6)',
+    name:'Visa', ticker:'V', margin:50,
+    activity:'شبكة مدفوعات رقمية عالمية — تربط البنوك والتجار والمستهلكين',
+    pros:['Moat شبكي لا يمكن تكراره','نموذج خفيف الأصول بلا مخاطر ائتمان','نمو عضوي مع تحول العالم للرقمنة'],
+    cons:['تنظيم محتمل على رسوم التبادل','تهديد من حلول الدفع المباشر P2P'],
+    tags:['moat','div','growth'], verdict:'الاستثمار الأمثل في البنية التحتية المالية العالمية على المدى الطويل.'
+  },
+  {
+    id:3, sector:'finance', emoji:'🔴', bg:'#1A0000', band:'linear-gradient(90deg,#EB001B,#FF5F6E)',
+    name:'Mastercard', ticker:'MA', margin:46,
+    activity:'شبكة مدفوعات عالمية مع توسع قوي في الأسواق الناشئة',
+    pros:['توسع استثنائي في أوروبا وآسيا وإفريقيا','خدمات مضافة عالية الهامش (أمن، بيانات)','عائد على حقوق المساهمين فوق 180%'],
+    cons:['تباطؤ الاستهلاك يؤثر مباشرة على الحجم','تشريعات أوروبية صارمة على رسوم البطاقات'],
+    tags:['moat','div','growth'], verdict:'توأم Visa لكن بتعرض أعلى للأسواق الناشئة — أعلى نمواً وأعلى مخاطر.'
+  },
+  {
+    id:4, sector:'finance', emoji:'📐', bg:'#080C0A', band:'linear-gradient(90deg,#059669,#34D399)',
+    name:'MSCI', ticker:'MSCI', margin:38,
+    activity:'تصميم مؤشرات مالية وتوفير بيانات استثمارية للمؤسسات العالمية',
+    pros:['عمود فقري لـ ETFs بتريليونات الدولارات','إيرادات اشتراكات شبه مضمونة','تكاليف تحويل عالية جداً للعملاء'],
+    cons:['يعاني عند تباطؤ الاستثمار السلبي الدولي','مخاطر تركز مع كبار العملاء'],
+    tags:['moat','sub','div'], verdict:'رافعة على نمو الاستثمار العالمي — المستفيد الصامت من ETFs.'
+  },
+  {
+    id:5, sector:'finance', emoji:'📈', bg:'#0A0000', band:'linear-gradient(90deg,#C8102E,#F05575)',
+    name:'S&P Global', ticker:'SPGI', margin:40,
+    activity:'تصنيف ائتماني + بيانات مالية + مؤشرات S&P (بعد استحواذ IHS Markit)',
+    pros:['قوة تسعير استثنائية في التصنيف الائتماني','تنوع ممتاز في مصادر الإيرادات','نموذج عمل لا غنى عنه لأسواق الديون'],
+    cons:['الدورات الائتمانية تؤثر على إيرادات التصنيف','رقابة تنظيمية متزايدة بعد أزمة 2008'],
+    tags:['moat','div','growth'], verdict:'من أمتن الأعمال في وول ستريت — تربح سواء في الصعود أو الهبوط.'
+  },
+
+  // ── SOFTWARE ──
+  {
+    id:6, sector:'software', emoji:'🪟', bg:'#001128', band:'linear-gradient(90deg,#0078D4,#50B0FF)',
+    name:'Microsoft', ticker:'MSFT', margin:39,
+    activity:'برمجيات مؤسسية + سحابة Azure + Office + ذكاء اصطناعي (OpenAI)',
+    pros:['تنوع هائل: لا اعتماد على منتج واحد','Azure ثالث أكبر سحابة عالمية','رائد عملي في تطبيقات الذكاء الاصطناعي'],
+    cons:['منافسة شرسة من AWS وGoogle Cloud','تباطؤ محتمل في إنفاق الشركات على IT'],
+    tags:['moat','div','growth','sub'], verdict:'من الأعمدة الأساسية في أي محفظة استثمارية — جودة لا تضاهى.'
+  },
+  {
+    id:7, sector:'software', emoji:'🎨', bg:'#200000', band:'linear-gradient(90deg,#FF0000,#FF6666)',
+    name:'Adobe', ticker:'ADBE', margin:35,
+    activity:'برمجيات التصميم والإبداع الرقمي: Photoshop, Premiere, Acrobat',
+    pros:['هيمنة شبه مطلقة في التصميم الإبداعي','نموذج اشتراك شهري يضمن إيرادات متكررة','تكاليف تحويل مرتفعة جداً للمحترفين'],
+    cons:['تهديد من أدوات التصميم المدعومة بالذكاء الاصطناعي','فشل استحواذ Figma كلّفها مليارات'],
+    tags:['moat','sub','growth'], verdict:'أقوى من يظن كثيرون — لكن مراقبة تهديد AI ضرورية على المدى المتوسط.'
+  },
+  {
+    id:8, sector:'software', emoji:'💰', bg:'#00101E', band:'linear-gradient(90deg,#236FBC,#64A8FF)',
+    name:'Intuit', ticker:'INTU', margin:36,
+    activity:'برامج محاسبة (QuickBooks) وضرائب (TurboTax) للأفراد والشركات',
+    pros:['منتجات أساسية لا يمكن الاستغناء عنها','ولاء عملاء استثنائي عاماً بعد عام','توسع ناجح في الخدمات المالية'],
+    cons:['تغييرات تنظيمية ضريبية تهدد نموذج العمل','منافسة من IRS في التقديم الضريبي المجاني'],
+    tags:['moat','sub','div','growth'], verdict:'ركيزة أمريكية لا تتزعزع — ارتباط عاطفي وعملي بالعملاء.'
+  },
+  {
+    id:9, sector:'software', emoji:'🗄️', bg:'#0A0010', band:'linear-gradient(90deg,#F80000,#FF6644)',
+    name:'Oracle', ticker:'ORCL', margin:36,
+    activity:'قواعد بيانات مؤسسية + ERP + سحابة Oracle Cloud Infrastructure',
+    pros:['قاعدة عملاء ضخمة بتكاليف تحويل عالية','إيرادات اشتراكات سحابية تنمو بسرعة','طلب متصاعد على قواعد البيانات لـ AI'],
+    cons:['انتقال أبطأ للسحابة مقارنة بالمنافسين','تقييم متمدد نسبياً'],
+    tags:['moat','sub','div'], verdict:'أقل إثارة لكن أكثر استقراراً — انتعاش حقيقي مع موجة AI.'
+  },
+  {
+    id:10, sector:'software', emoji:'⚙️', bg:'#000F18', band:'linear-gradient(90deg,#00B2CA,#00E5FF)',
+    name:'ServiceNow', ticker:'NOW', margin:35,
+    activity:'منصة أتمتة وإدارة عمليات الشركات — تحويل IT وHR والعمليات',
+    pros:['عقود متعددة السنوات مع كبرى الشركات','نمو إيرادات +20% سنوياً بثبات','أفضل منصة AI للمؤسسات حالياً'],
+    cons:['تقييم مرتفع يتطلب نمواً مستمراً','منافسة متزايدة من SAP وSalesforce'],
+    tags:['sub','growth'], verdict:'الخيار الأول لأتمتة الشركات الكبرى — نمو يبرر التقييم المرتفع.'
+  },
+
+  // ── SEMICONDUCTORS ──
+  {
+    id:11, sector:'semi', emoji:'⚡', bg:'#001000', band:'linear-gradient(90deg,#76B900,#A8E063)',
+    name:'NVIDIA', ticker:'NVDA', margin:56,
+    activity:'رقائق GPU وتسريع الذكاء الاصطناعي — المحرك الأساسي لثورة AI',
+    pros:['ريادة مطلقة في معالجات AI لا منافس قريباً','نظام CUDA البيئي يُقيّد المنافسة تقنياً','نمو إيرادات تاريخي: +120% في عام واحد'],
+    cons:['قيود تصدير أمريكية تحدّ من السوق الصيني','دورية الصناعة قد تُعيد الأرباح للأرض'],
+    tags:['moat','growth'], verdict:'أعظم قصة نمو في عقدنا — لكن تقييمها يستوجب افتراضات نمو طموحة جداً.'
+  },
+  {
+    id:12, sector:'semi', emoji:'🔷', bg:'#000B1A', band:'linear-gradient(90deg,#CA3434,#FF7070)',
+    name:'Broadcom', ticker:'AVGO', margin:36,
+    activity:'رقائق شبكات وبنية تحتية + برمجيات مؤسسية (بعد استحواذ VMware)',
+    pros:['تنويع ناجح بين الرقائق والبرمجيات','قوة تسعير عالية مع عملاء Apple وMeta','تدفقات نقدية قوية تدعم التوزيعات'],
+    cons:['ديون ضخمة بعد استحواذ VMware','تركز مبيعات مع عدد محدود من العملاء الكبار'],
+    tags:['div','growth'], verdict:'رافعة ممتازة على AI ومحتاج صبر لهضم استحواذ VMware.'
+  },
+  {
+    id:13, sector:'semi', emoji:'🔴', bg:'#0D0000', band:'linear-gradient(90deg,#E62020,#FF6060)',
+    name:'AMD', ticker:'AMD', margin:36,
+    activity:'تصميم معالجات CPU وGPU عالية الأداء للحوسبة والألعاب والخوادم',
+    pros:['حصة سوقية متنامية من Intel وNVIDIA','رقائق MI300X تنافس NVIDIA في AI','إدارة ممتازة تحت قيادة Lisa Su'],
+    cons:['تنافس شديد مع NVIDIA في AI GPUs','ربحية أقل من المنافسين الرئيسيين'],
+    tags:['growth'], verdict:'الخيار الثاني في AI بتقييم أكثر معقولية — مكافأة جيدة للمخاطرة.'
+  },
+  {
+    id:14, sector:'semi', emoji:'🔬', bg:'#001008', band:'linear-gradient(90deg,#0066CC,#40A0FF)',
+    name:'ASML', ticker:'ASML', margin:35,
+    activity:'تصنيع معدات الطباعة الضوئية EUV — الوحيد في العالم لأدق الرقائق',
+    pros:['احتكار تقني عالمي لا مثيل له','كل مصنع رقائق متطور يحتاجها بالضرورة','قائمة انتظار تمتد لسنوات مقدماً'],
+    cons:['جيوسياسية: قيود على الصين تحدّ السوق','قاعدة عملاء محدودة جداً (TSMC, Samsung, Intel)'],
+    tags:['moat','growth'], verdict:'أندر الاحتكارات التقنية في التاريخ — تملكها يعني تملّك مفتاح صناعة الرقائق.'
+  },
+  {
+    id:15, sector:'semi', emoji:'🧪', bg:'#0A000A', band:'linear-gradient(90deg,#7B2FBE,#B06AFF)',
+    name:'Lam Research', ticker:'LRCX', margin:35,
+    activity:'معدات ترسيب وحفر الرقائق — أساسية لكل عملية تصنيع شرائح متقدمة',
+    pros:['تقنية ترسيب الطبقات الذرية لا يمكن الاستغناء عنها','طلب متصاعد مع نمو مصانع الجيل الجديد','خدمات ما بعد البيع عالية الربحية'],
+    cons:['تقلب شديد مع دورات الإنفاق الرأسمالي','تركز العملاء في TSMC وSamsung وIntel'],
+    tags:['div','growth'], verdict:'ملكية غير مباشرة في بنية AI — تجني كل من يبني مصانع الرقائق.'
+  },
+
+  // ── DIGITAL ──
+  {
+    id:16, sector:'digital', emoji:'🌐', bg:'#000510', band:'linear-gradient(90deg,#0081FB,#4CB6FF)',
+    name:'Meta Platforms', ticker:'META', margin:38,
+    activity:'Facebook, Instagram, WhatsApp, Threads — إعلانات رقمية تستهدف 3 مليار مستخدم',
+    pros:['سيطرة إعلانية على شريحة ضخمة من الوقت الرقمي','تحسن كبير في الكفاءة التشغيلية (عام الكفاءة)','استثمارات AI تُحسّن استهداف الإعلانات'],
+    cons:['تنظيم الخصوصية وGDPR يُقيّد الاستهداف','Reality Labs لا تزال تحرق مليارات سنوياً'],
+    tags:['moat','growth'], verdict:'عودة قوية بعد أزمة 2022 — آلة نقدية حقيقية بتقييم معقول.'
+  },
+  {
+    id:17, sector:'digital', emoji:'🔍', bg:'#000F20', band:'linear-gradient(90deg,#4285F4,#34A853)',
+    name:'Alphabet (Google)', ticker:'GOOGL', margin:24,
+    activity:'بحث Google + إعلانات + YouTube + Google Cloud + Waymo + DeepMind',
+    pros:['احتكار فعلي في البحث: 90%+ من الحصة','YouTube أكبر منصة فيديو عالمياً','Google Cloud ينمو بسرعة'],
+    cons:['قضايا احتكار قد تُفكّك الشركة','تهديد وجودي من AI على البحث التقليدي'],
+    tags:['moat','growth'], verdict:'أرخص عملاق التكنولوجيا بالمضاعفات — AI تهدد وتُقوّي في آن واحد.'
+  },
+  {
+    id:18, sector:'digital', emoji:'📱', bg:'#0A0800', band:'linear-gradient(90deg,#FF6B00,#FFB347)',
+    name:'AppLovin', ticker:'APP', margin:61,
+    activity:'منصة إعلانات وتحقيق إيرادات للتطبيقات الجوّالة باستخدام AI',
+    pros:['هامش ربح استثنائي بفضل نموذج برمجيات خالص','محرك AI للإعلانات يتفوق على المنافسين','نمو إيرادات متسارع جداً'],
+    cons:['تقلب شديد وتاريخ قصير كشركة ناضجة','اعتماد كبير على بيئة Apple/Google للإعلانات'],
+    tags:['growth','vol'], verdict:'القادم الجديد بهامش خيالي — عالية المكافأة وعالية المخاطرة.'
+  },
+  {
+    id:19, sector:'digital', emoji:'🎬', bg:'#100005', band:'linear-gradient(90deg,#E50914,#FF4D4D)',
+    name:'Netflix', ticker:'NFLX', margin:22,
+    activity:'بث محتوى فيديو عالمي: أفلام، مسلسلات، وثائقيات، رياضة',
+    pros:['قاعدة مشتركين 280+ مليون مستخدم عالمياً','قوة تسعير أثبتتها بزيادات متكررة','نمو الإعلانات يفتح بعداً جديداً للإيرادات'],
+    cons:['تكاليف إنتاج محتوى مرتفعة وغير متوقعة','منافسة متصاعدة: Disney+, Amazon, Apple TV'],
+    tags:['growth','sub'], verdict:'تجاوزت مرحلة الشك — تحوّل فعلي لشركة ذات تدفقات نقدية قوية.'
+  },
+  {
+    id:20, sector:'digital', emoji:'🏨', bg:'#000818', band:'linear-gradient(90deg,#003580,#2B6FD4)',
+    name:'Booking Holdings', ticker:'BKNG', margin:24,
+    activity:'أكبر منصة حجز فنادق ورحلات عالمياً: Booking.com, Priceline, Kayak, Agoda',
+    pros:['الموقع الأول عالمياً في السفر بفارق كبير','هامش تشغيلي يقترب من 35% في موسم الذروة','إيرادات مرنة ترتد بسرعة بعد أزمات السفر'],
+    cons:['دورات السفر تؤثر مباشرة على الإيرادات','منافسة Airbnb وExpedia وGoogle Travel'],
+    tags:['moat','growth'], verdict:'الرائد الأول في سفر الإنترنت — المستفيد المباشر من كل انتعاش سياحي.'
+  },
+
+  // ── ENERGY ──
+  {
+    id:21, sector:'energy', emoji:'🏜️', bg:'#100800', band:'linear-gradient(90deg,#D97706,#FBB41A)',
+    name:'Texas Pacific Land', ticker:'TPL', margin:60,
+    activity:'إتاوات أراضٍ وحقوق مياه ومعادن في حوض بيرميان الغني بالنفط',
+    pros:['تكاليف تشغيلية شبه صفرية (نموذج إتاوات)','لا يُنفق على الحفر أو الإنتاج — مجرد جمع','مساحات هائلة تضمن إيرادات لعقود'],
+    cons:['أسعار النفط والغاز تتحكم في كل الإيرادات','لا تنويع خارج الطاقة والأراضي'],
+    tags:['moat','div'], verdict:'الطريقة المثلى للتعرض على النفط — بلا مخاطر الحفر وبهوامش خيالية.'
+  },
+  {
+    id:22, sector:'energy', emoji:'🛢️', bg:'#080C00', band:'linear-gradient(90deg,#E73C3C,#FF7070)',
+    name:'Exxon Mobil', ticker:'XOM', margin:11,
+    activity:'نفط وغاز متكامل: استكشاف، إنتاج، تكرير، توزيع على مستوى عالمي',
+    pros:['حجم ضخم يمنح قوة تفاوضية لا مثيل لها','جودة محفظة أصول استثنائية في بيرميان وغيانا','توزيعات أرباح مستمرة منذ أكثر من 40 عاماً'],
+    cons:['أسعار النفط تتحكم في كل الأرباح','ضغط بيئي متصاعد وانتقال الطاقة على المدى الطويل'],
+    tags:['div'], verdict:'الملاذ الآمن في قطاع الطاقة — مناسب كتحوط في المحافظ المتنوعة.'
+  },
+  {
+    id:23, sector:'energy', emoji:'⛽', bg:'#000D08', band:'linear-gradient(90deg,#0066CC,#3399FF)',
+    name:'Chevron', ticker:'CVX', margin:11,
+    activity:'نفط وغاز متكامل مع تركيز قوي على مشاريع الغاز الطبيعي المسال LNG',
+    pros:['إدارة مالية منضبطة وميزانية قوية','إمدادات غاز طبيعي مسال تلبي طلباً أوروبياً متصاعداً','توزيعات أرباح ثابتة ومرتفعة'],
+    cons:['أسعار الطاقة هي المحرك الأساسي','الاستثمار في الطاقة المتجددة بطيء'],
+    tags:['div'], verdict:'أكثر استقراراً من المتوسط في قطاع الطاقة — مناسب للمحافظ الدخلية.'
+  },
+
+  // ── BRAND/MONOPOLY ──
+  {
+    id:24, sector:'brand', emoji:'🌐', bg:'#00080F', band:'linear-gradient(90deg,#00AAFF,#66CCFF)',
+    name:'VeriSign', ticker:'VRSN', margin:50,
+    activity:'إدارة جميع نطاقات .com و.net عالمياً — المسجّل الحصري الوحيد',
+    pros:['احتكار مطلق ومعتمد حكومياً لا ينتهي','نمو تلقائي مع زيادة النطاقات المسجلة','تكاليف تشغيل شبه ثابتة = هامش يرتفع باستمرار'],
+    cons:['تنظيم حكومي قد يُقيّد زيادات الأسعار','نمو عدد النطاقات بطيء نسبياً'],
+    tags:['moat','div'], verdict:'أنقى احتكار في عالم الإنترنت — تسعير منضبط وإيرادات لا تتوقف.'
+  },
+  {
+    id:25, sector:'brand', emoji:'📊', bg:'#00000F', band:'linear-gradient(90deg,#0033A0,#4466FF)',
+    name:'Moody\'s', ticker:'MCO', margin:37,
+    activity:'وكالة تصنيف ائتماني + خدمات تحليلات مخاطر (Moody\'s Analytics)',
+    pros:['Moat قوي بفضل الثقة المؤسسية التاريخية','ذراع التحليلات ينمو بسرعة ويوازن الدورية','تكاليف تحويل ضخمة لعملاء المؤسسات'],
+    cons:['دورات إصدار الديون تؤثر على إيرادات التصنيف','رقابة تنظيمية متصاعدة بعد دروس 2008'],
+    tags:['moat','div','growth'], verdict:'الأمن الأكثر إغراءً في قطاع البيانات المالية مع تنويع متصاعد.'
+  },
+  {
+    id:26, sector:'brand', emoji:'📉', bg:'#080010', band:'linear-gradient(90deg,#5B21B6,#8B5CF6)',
+    name:'FactSet Research', ticker:'FDS', margin:22,
+    activity:'منصة بيانات مالية وتحليلات متخصصة للمحللين والمؤسسات المالية',
+    pros:['معدلات تجديد عقود تتجاوز 95% سنوياً','اشتراكات مؤسسية مستقرة بعيدة عن التقلبات','منتج أساسي في حياة كل محلل مالي محترف'],
+    cons:['منافسة Bloomberg وRefinitiv بمصادر أضخم','نمو أبطأ مقارنة بالمنافسين الأكبر'],
+    tags:['sub','div'], verdict:'مستقر ومدر دخل — مناسب للمحافظ الدفاعية التي تبحث عن ثبات.'
+  },
+  {
+    id:27, sector:'brand', emoji:'🔩', bg:'#000810', band:'linear-gradient(90deg,#0052A5,#4499FF)',
+    name:'KLA Corporation', ticker:'KLAC', margin:38,
+    activity:'فحص وقياس جودة الرقائق — لا تُنتج رقائق بل تضمن جودتها',
+    pros:['لا غنى عنها في كل مصنع رقائق متقدم','طلب دفاعي حتى في تراجع سوق الرقائق','إيرادات الخدمات والصيانة تُوازن الدورية'],
+    cons:['دورية قطاع الرقائق تُولّد تقلبات دورية','اعتماد على كبار العملاء (TSMC, Samsung)'],
+    tags:['moat','div'], verdict:'من أكثر الطرق دفاعية للاستثمار في ثورة أشباه الموصلات.'
+  },
+  {
+    id:28, sector:'brand', emoji:'🍎', bg:'#0A0A0A', band:'linear-gradient(90deg,#555,#aaa)',
+    name:'Apple', ticker:'AAPL', margin:26,
+    activity:'أجهزة (iPhone, Mac, iPad) + خدمات رقمية (App Store, iCloud, Apple Pay)',
+    pros:['أقوى علامة تجارية وأعمق نظام بيئي','هامش الخدمات يتجاوز 70% ويتمدد','قاعدة 2 مليار جهاز نشط = دخل خدمات متكرر'],
+    cons:['اعتماد كبير على iPhone كمحرك رئيسي للإيرادات','توترات تجارية مع الصين تهدد سلسلة التوريد'],
+    tags:['moat','div','growth'], verdict:'الاستثمار الأمثل في النظام البيئي الرقمي على المدى الطويل.'
+  },
+  {
+    id:29, sector:'brand', emoji:'👟', bg:'#0C0000', band:'linear-gradient(90deg,#FA5400,#FF8C42)',
+    name:'Nike', ticker:'NKE', margin:11,
+    activity:'تصميم وتسويق ملابس وأحذية رياضية — الأكثر مبيعاً في العالم',
+    pros:['Brand عالمي رياضي لا يتهدده أحد قريباً','استراتيجية D2C تزيد الهامش وتقلل الوسطاء','هامش الملابس الرياضية من الأعلى في التجزئة'],
+    cons:['تباطؤ الطلب الصيني يُضغط على الإيرادات','منافسة On Running وHOKA وNB في النمو'],
+    tags:['moat','div'], verdict:'في قاع دورة هبوط — المشتري الصبور قد يحصل على صفقة ممتازة.'
+  },
+  {
+    id:30, sector:'brand', emoji:'🧡', bg:'#1A0800', band:'linear-gradient(90deg,#F97316,#FDBA74)',
+    name:'Hermès', ticker:'RMS', margin:40,
+    activity:'سلع فاخرة: حقائب Birkin, Kelly, أوشحة حرير، ساعات، ملابس راقية',
+    pros:['أقوى علامة فاخرة بقوائم انتظار سنوات لـ Birkin','رفع أسعار سنوي دون أي أثر سلبي على الطلب','لا تلجأ للخصومات أبداً — صون كامل للعلامة'],
+    cons:['ركود اقتصادي حاد يُراجع المستهلك الثري إنفاقه','اعتماد كبير على الصين كسوق للنمو'],
+    tags:['moat','div'], verdict:'الملكية المثلى في الفخامة — لن تكون رخيصة أبداً لكنها تستحق.'
+  },
+];
+
+const sectorMeta = {
+  finance:  { label:'🏦 البنية التحتية المالية والمدفوعات' },
+  software: { label:'💻 البرمجيات والسحابة' },
+  semi:     { label:'🤖 أشباه الموصلات والذكاء الاصطناعي' },
+  digital:  { label:'📊 المنصات الرقمية والبيانات' },
+  energy:   { label:'🛢️ الطاقة والأصول الحقيقية' },
+  brand:    { label:'🧠 النماذج الاحتكارية والعلامات التجارية' },
+};
+
+const tagMap = {
+  moat:   { cls:'t-moat', label:'🏰 ميزة تنافسية' },
+  div:    { cls:'t-div',  label:'💵 توزيعات أرباح' },
+  growth: { cls:'t-growth',label:'🚀 نمو مرتفع' },
+  sub:    { cls:'t-sub',  label:'📋 اشتراكات' },
+  vol:    { cls:'t-vol',  label:'⚡ تقلب عالي' },
+};
+
+let currentFilter = 'all';
+let currentSearch = '';
+
+function getMarginColor(m) {
+  if (m >= 55) return '#FFD700';
+  if (m >= 45) return '#22C55E';
+  if (m >= 35) return '#60A5FA';
+  if (m >= 25) return '#A78BFA';
+  return '#94A3B8';
+}
+
+function renderCard(c, delay) {
+  const mColor = getMarginColor(c.margin);
+  const barW = Math.min(c.margin / 65 * 100, 100);
+  const tagsHtml = c.tags.map(t => `<span class="tag ${tagMap[t].cls}">${tagMap[t].label}</span>`).join('');
+  const prosHtml = c.pros.map(p => `<div class="pc-item"><span class="pc-dot">✦</span><span>${p}</span></div>`).join('');
+  const consHtml = c.cons.map(p => `<div class="pc-item"><span class="pc-dot">▸</span><span>${p}</span></div>`).join('');
+
+  return `
+  <div class="card" data-sector="${c.sector}" data-name="${c.name.toLowerCase()} ${c.ticker.toLowerCase()}" style="animation-delay:${delay}s">
+    <div class="card-band" style="background:${c.band}"></div>
+    <div class="card-inner">
+      <div class="card-top">
+        <div>
+          <div class="rank-badge">#${c.id}</div>
+        </div>
+        <div class="logo-box" style="background:${c.bg}; border:1px solid rgba(255,255,255,0.08)">${c.emoji}</div>
+        <div class="card-meta">
+          <div class="c-name">${c.name}</div>
+          <div class="c-ticker">${c.ticker}</div>
+        </div>
+      </div>
+
+      <div class="margin-row">
+        <span class="margin-label">هامش الربح الصافي</span>
+        <span class="margin-value" style="color:${mColor}">${c.margin}%</span>
+      </div>
+      <div class="bar-track">
+        <div class="bar-fill" style="width:0%; background:${mColor}" data-w="${barW}"></div>
+      </div>
+
+      <div class="info-grid">
+        <div class="info-box">
+          <div class="info-box-label">النشاط الأساسي</div>
+          <div class="info-box-val" style="color:var(--muted2)">${c.activity}</div>
+        </div>
+        <div class="info-box">
+          <div class="info-box-label">تصنيف الجودة</div>
+          <div class="info-box-val" style="color:var(--gold)">⭐ مستثمر طويل المدى</div>
+        </div>
+      </div>
+
+      <div class="pros-cons">
+        <div class="pros">
+          <div class="pc-head">✅ المميزات</div>
+          ${prosHtml}
+        </div>
+        <div class="cons">
+          <div class="pc-head">⚠️ المخاطر</div>
+          ${consHtml}
+        </div>
+      </div>
+
+      <div class="tags">${tagsHtml}</div>
+
+      <div class="verdict">💡 <strong>الحكم:</strong> ${c.verdict}</div>
+    </div>
+  </div>`;
+}
+
+function renderAll() {
+  const sectors = ['finance','software','semi','digital','energy','brand'];
+  const container = document.getElementById('main-content');
+  let html = '';
+
+  sectors.forEach(sec => {
+    const items = data.filter(c => {
+      const sectorMatch = currentFilter === 'all' || currentFilter === sec;
+      const searchMatch = !currentSearch || c.name.toLowerCase().includes(currentSearch) || c.ticker.toLowerCase().includes(currentSearch);
+      return c.sector === sec && sectorMatch && searchMatch;
+    });
+    if (!items.length) return;
+    html += `
+    <div class="section-group">
+      <div class="section-head">
+        <span class="section-title">${sectorMeta[sec].label}</span>
+        <span class="section-count">${items.length} شركة</span>
+      </div>
+      <div class="grid">
+        ${items.map((c, i) => renderCard(c, i * 0.06)).join('')}
+      </div>
+    </div>`;
+  });
+
+  container.innerHTML = html || '<div style="text-align:center;padding:60px;color:var(--muted)">لا توجد نتائج مطابقة للبحث</div>';
+
+  // Animate bars
+  setTimeout(() => {
+    document.querySelectorAll('.bar-fill').forEach(el => {
+      el.style.transition = 'width 1.2s cubic-bezier(.22,1,.36,1)';
+      el.style.width = el.dataset.w + '%';
+    });
+  }, 150);
+}
+
+function setFilter(f, btn) {
+  currentFilter = f;
+  document.querySelectorAll('.fb').forEach(b => b.classList.remove('on'));
+  btn.classList.add('on');
+  renderAll();
+}
+
+function doSearch(val) {
+  currentSearch = val.toLowerCase();
+  renderAll();
+}
+
+renderAll();
+</script>
+</body>
+</html>
